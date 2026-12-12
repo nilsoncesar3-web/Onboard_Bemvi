@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Onboarding BEMVI HUB | Mariel Osório</title>
+<meta name="description" content="Guia de onboarding da BEMVI HUB para Mariel Osório: linha do tempo de 15 dias, fases, caminho das dívidas, checklist de documentos e roteiro de janeiro a junho de 2027.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#0b0b0d">
+<meta property="og:title" content="Onboarding BEMVI HUB | Mariel Osório">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b0d;--surface:#17131a;--ink:#f8eff4;--muted:#c2adb9;--line:#3b2a35;--accent:#ff2e93;--accent-ink:#0b0b0d;--soft:#241a21;color-scheme:dark}
+html{scroll-padding-top:60px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.2rem,6vw,3.8rem)}h2{font-size:clamp(1.6rem,3.5vw,2.1rem)}h3{font-size:1.1rem;font-weight:500}
+p{margin:0 0 .8em;max-width:62ch}a{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:48px 0;border-top:1px solid var(--line)}
+.sub{color:var(--muted);margin-bottom:24px}
+.hero{padding:64px 0 48px;border-bottom:4px solid var(--accent);background:radial-gradient(ellipse at 85% 0,#ff2e9333,transparent 60%),#000}
+.stats{display:flex;flex-wrap:wrap;gap:14px;margin:26px 0}
+.stat{border:2px solid var(--accent);border-radius:16px;padding:12px 20px;text-align:center;min-width:110px}
+.stat b{display:block;font:700 2.4rem/1 Fraunces,serif;color:var(--accent)}
+.stat span{font-size:.9rem;color:var(--muted)}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:14px 26px;border-radius:999px;font:700 1rem "DM Sans",sans-serif;text-decoration:none;border:0;cursor:pointer;margin:6px 8px 0 0}
+.btn.line{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+.btn:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:#000d;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;gap:20px;overflow-x:auto;padding-top:12px;padding-bottom:12px;white-space:nowrap}
+nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem}nav a:hover{color:var(--accent)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+.ic{font-size:1.9rem;display:block;margin-bottom:6px}
+.card small{color:var(--muted);display:block}
+/* days strip */
+.days{display:grid;grid-template-columns:repeat(16,1fr);gap:4px;margin:8px 0 22px}
+.d{background:var(--soft);border-radius:8px;text-align:center;padding:8px 0;font-size:.8rem;color:var(--muted)}
+.d.on{background:var(--accent);color:var(--accent-ink);font-weight:700}
+.d.mid{border:1px dashed var(--accent);color:var(--ink)}
+@media(max-width:640px){.days{grid-template-columns:repeat(8,1fr)}}
+.ms{border-top:4px solid var(--accent)}
+.ms b{font:700 1.5rem Fraunces,serif;color:var(--accent);display:block}
+/* chips + flow */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:.88rem}
+.flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.flow li{flex:1 1 120px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 12px;text-align:center;position:relative;font-size:.92rem}
+.flow li b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--accent-ink);margin:0 auto 6px}
+.flow li small{display:block;color:var(--muted)}
+.note{border-left:4px solid var(--accent);background:var(--soft);padding:12px 16px;border-radius:0 12px 12px 0;margin-top:18px;font-size:.95rem}
+/* roadmap */
+.road{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.mo{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 10px;text-align:center;font-size:.9rem;position:relative}
+.mo i{display:block;font-style:normal;font-size:1.8rem}
+.mo b{display:block;color:var(--accent);margin:2px 0}
+.mo.rev{border:2px solid var(--accent)}
+.mo em{display:block;font-style:normal;font-size:.75rem;color:var(--accent-ink);background:var(--accent);border-radius:99px;margin-top:6px;padding:1px 0}
+@media(max-width:760px){.road{grid-template-columns:repeat(2,1fr)}}
+/* checklist */
+.bar{height:12px;background:var(--soft);border-radius:99px;overflow:hidden;margin:8px 0 22px}
+.bar div{height:100%;width:0;background:var(--accent);transition:width .3s}
+.ck{list-style:none;margin:0;padding:0}
+.ck li{margin-bottom:10px}
+.ck label{display:flex;gap:10px;cursor:pointer;align-items:flex-start}
+.ck input{width:20px;height:20px;accent-color:var(--accent);flex:none;margin-top:3px}
+.ck input:checked+span{text-decoration:line-through;color:var(--muted)}
+/* tasks */
+.task{display:flex;gap:14px;align-items:center}
+.task .dt{flex:none;background:var(--accent);color:var(--accent-ink);border-radius:12px;padding:8px 10px;text-align:center;font-weight:700;min-width:64px;line-height:1.15}
+/* form */
+label.f{display:block;font-weight:700;margin:20px 0 8px}
+textarea,input.t{width:100%;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font:inherit}
+textarea{min-height:84px;resize:vertical}
+#st{margin-top:14px;color:var(--muted)}
+.hg{display:grid;grid-template-columns:1fr minmax(220px,330px);gap:36px;align-items:center}
+.logo{border-radius:50%;display:block;margin-bottom:18px;box-shadow:0 0 0 3px var(--accent)}
+.ph{margin:0;position:relative}
+.ph img{width:100%;height:auto;display:block;border-radius:24px;box-shadow:12px 12px 0 var(--accent)}
+@media(max-width:760px){.hg{grid-template-columns:1fr}.ph{max-width:300px;margin:8px 12px 12px 0}}
+.fl{display:flex;align-items:center;gap:12px}.fl img{border-radius:50%}
+footer{padding:32px 0 48px;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar div{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap hg"><div class="ht">
+<img class="logo" src="assets/logo.png" alt="BEMVI HUB, longevidade, sustentabilidade e cuidados inteligentes" width="88" height="88">
+<h1>Onboarding BEMVI HUB</h1>
+<p>Mariel Osório · Programa de Cardiologia<br>Início do acompanhamento: 10/12/2026</p>
+<div class="stats">
+<div class="stat"><b>15</b><span>dias de onboarding</span></div>
+<div class="stat"><b>3</b><span>fases</span></div>
+<div class="stat"><b>6</b><span>meses de plano</span></div>
+</div>
+<a class="btn" href="https://forms.gle/CZ48b2WNAfG9eTZc7" target="_blank" rel="noopener">Responder o formulário SWOT</a>
+<a class="btn line" href="https://wa.me/5586988246013" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+<figure class="ph"><img src="assets/mariel.jpg" alt="Mariel Osório, cardiologista" width="340" height="510" fetchpriority="high"></figure>
+</div></header>
+<nav aria-label="Seções"><div class="wrap"><a href="#dias">15 dias</a><a href="#fases">Fases</a><a href="#dividas">Dívidas</a><a href="#docs">Documentos</a><a href="#plano">Plano 2027</a><a href="#semana">Esta semana</a><a href="#kickoff">Kickoff</a><a href="#parceria">Parceria</a></div></nav>
+
+<main>
+<section id="dias"><div class="wrap">
+<h2>Seus primeiros 15 dias</h2>
+<p class="sub">Dezembro de 2026: do contrato ao plano pronto.</p>
+<div class="days" aria-hidden="true">
+<div class="d on">10</div><div class="d">11</div><div class="d">12</div><div class="d mid">13</div><div class="d on">14</div><div class="d on">15</div><div class="d mid">16</div><div class="d mid">17</div><div class="d">18</div><div class="d">19</div><div class="d">20</div><div class="d mid">21</div><div class="d mid">22</div><div class="d mid">23</div><div class="d">24</div><div class="d on">25</div>
+</div>
+<div class="grid">
+<div class="card ms"><b>10/12</b><span class="ic">✍️</span>Início e contrato assinado</div>
+<div class="card ms"><b>14/12</b><span class="ic">📝</span>Prazo do questionário<small>+ envio de documentos</small></div>
+<div class="card ms"><b>15/12</b><span class="ic">📊</span>Análise financeira PJ e PF, juntas</div>
+<div class="card ms"><b>13 a 17/12</b><span class="ic">🎯</span>Kickoff de 60 min</div>
+<div class="card ms"><b>21 a 23/12 ou 28/12</b><span class="ic">🤝</span>Reunião estratégica</div>
+<div class="card ms"><b>25/12</b><span class="ic">📦</span>Diagnóstico, mapa de dívidas e plano prontos</div>
+</div>
+<p class="sub" style="margin-top:14px">Rosa cheio: marcos fixos. Contorno tracejado: janelas de agendamento.</p>
+</div></section>
+
+<section id="fases"><div class="wrap">
+<h2>As 3 fases</h2>
+<div class="grid">
+<div class="card"><span class="ic">💰</span><h3>1. Análise financeira</h3><small>Entradas, saídas, dívidas e patrimônio, PF e PJ.</small><div class="chips"><span class="chip">Diagnóstico</span><span class="chip">Ajustes</span><span class="chip">Metas mensais</span></div></div>
+<div class="card"><span class="ic">🧾</span><h3>2. Dívidas</h3><small>Mapear, priorizar, renegociar e quitar.</small><div class="chips"><span class="chip">Mapa único</span><span class="chip">Renegociação</span><span class="chip">Quitação</span></div></div>
+<div class="card"><span class="ic">🚀</span><h3>3. Plano Jan–Jun/2027</h3><small>Construído a partir do que você deseja.</small><div class="chips"><span class="chip">Posicionamento</span><span class="chip">Programa de assinatura</span><span class="chip">Visibilidade</span></div></div>
+</div>
+<h3 style="margin-top:32px">O que analisamos</h3>
+<div class="grid">
+<div class="card"><h3>👩‍⚕️ Pessoa física</h3><div class="chips"><span class="chip">Renda e fontes</span><span class="chip">Despesas</span><span class="chip">Cartões e crédito</span><span class="chip">Reserva</span><span class="chip">Investimentos</span><span class="chip">Seguros</span></div></div>
+<div class="card"><h3>🏥 Pessoa jurídica</h3><div class="chips"><span class="chip">Faturamento</span><span class="chip">Custos</span><span class="chip">Impostos</span><span class="chip">Pró-labore</span><span class="chip">Separação PF/PJ</span><span class="chip">Ponto de equilíbrio</span></div></div>
+</div>
+</div></section>
+
+<section id="dividas"><div class="wrap">
+<h2>Caminho das dívidas</h2>
+<p class="sub">Nada é negociado antes de validarmos juntas.</p>
+<ol class="flow">
+<li><b>1</b>Mapear<small>Dez</small></li><li><b>2</b>Priorizar<small>Dez</small></li><li><b>3</b>Capacidade de pagamento<small>Dez</small></li><li><b>4</b>Estratégia por credor<small>Dez / jan</small></li><li><b>5</b>Negociar<small>Jan e fev</small></li><li><b>6</b>Acompanhar<small>Jan a jun</small></li><li><b>7</b>Prevenir<small>Março em diante</small></li>
+</ol>
+<div class="note">Não assine acordos nem pague entradas antes de conversarmos. Para dívidas altas, tributárias ou judiciais, consulte advogado e contador. A BEMVI organiza a estratégia, sem substituir assessoria jurídica, contábil ou de investimentos.</div>
+</div></section>
+
+<section id="docs"><div class="wrap">
+<h2>Checklist de documentos</h2>
+<p class="sub" id="prog">0 de 12 itens reunidos. Se faltar algo, avise: seguimos com o que houver.</p>
+<div class="bar" role="progressbar" aria-label="Progresso do checklist"><div id="pb"></div></div>
+<div class="grid">
+<div class="card"><h3>👩‍⚕️ Pessoa física</h3><ul class="ck">
+<li><label><input type="checkbox"><span>Extratos e faturas de cartão (6 a 12 meses)</span></label></li>
+<li><label><input type="checkbox"><span>Imposto de Renda mais recente</span></label></li>
+<li><label><input type="checkbox"><span>Lista de dívidas (financiamentos, cartões, empréstimos)</span></label></li>
+<li><label><input type="checkbox"><span>Contratos, saldos e juros das dívidas</span></label></li>
+<li><label><input type="checkbox"><span>Despesas fixas recorrentes</span></label></li>
+<li><label><input type="checkbox"><span>Investimentos e patrimônio</span></label></li></ul></div>
+<div class="card"><h3>🏥 Pessoa jurídica</h3><ul class="ck">
+<li><label><input type="checkbox"><span>Extratos da PJ (6 a 12 meses)</span></label></li>
+<li><label><input type="checkbox"><span>Regime tributário e guias recentes</span></label></li>
+<li><label><input type="checkbox"><span>Faturamento mensal por fonte</span></label></li>
+<li><label><input type="checkbox"><span>Balancete ou DRE, se houver</span></label></li>
+<li><label><input type="checkbox"><span>Contratos de aluguel, equipamentos e folha</span></label></li>
+<li><label><input type="checkbox"><span>Dívidas e financiamentos da PJ</span></label></li></ul></div>
+</div>
+<p class="sub" style="margin-top:14px">🔒 Tudo é tratado sob termo de sigilo.</p>
+</div></section>
+
+<section id="plano"><div class="wrap">
+<h2>Roteiro Jan–Jun 2027</h2>
+<p class="sub">Modelo preliminar, ajustado após o kickoff.</p>
+<div class="road">
+<div class="mo"><i>🧱</i><b>Janeiro</b>Base e primeiras negociações</div>
+<div class="mo"><i>🏗️</i><b>Fevereiro</b>Programa de assinatura desenhado</div>
+<div class="mo rev"><i>🩺</i><b>Março</b>Piloto com pacientes<em>Revisão estratégica</em></div>
+<div class="mo"><i>🌱</i><b>Abril</b>Consolidação e nova frente</div>
+<div class="mo"><i>🎬</i><b>Maio</b>Vídeo, fotos e oratória</div>
+<div class="mo"><i>🏁</i><b>Junho</b>Balanço e próximo ciclo</div>
+</div>
+<div class="note">Indicações, exames, condutas e conteúdo clínico são decididos exclusivamente por você, respeitando as normas de publicidade médica.</div>
+</div></section>
+
+<section id="semana"><div class="wrap">
+<h2>Sua agenda desta semana</h2>
+<div class="grid">
+<div class="card task"><div class="dt">até<br>14/12</div><div>Responder o questionário e enviar os documentos</div></div>
+<div class="card task"><div class="dt">15/12</div><div>Análise financeira PJ e PF, juntas</div></div>
+<div class="card task"><div class="dt">13 a<br>17/12</div><div>Kickoff de 60 min</div></div>
+<div class="card task"><div class="dt">21 a 23<br>ou 28</div><div>Reunião estratégica de 60 min</div></div>
+</div>
+<p style="margin-top:16px">Envie também o contato do seu <b>contador</b> (e do advogado, se houver).</p>
+</div></section>
+
+<section id="kickoff"><div class="wrap">
+<h2>Perguntas do kickoff</h2>
+<p class="sub">Responda abaixo e envie: abre seu e-mail já endereçado a suylanesb@hotmail.com.</p>
+<div id="kf">
+<label class="f" for="nome">Seu nome</label><input class="t" id="nome" type="text" value="Mariel Osório" autocomplete="name">
+<label class="f" for="q1">1. Como você gostaria que fosse a sua vida profissional em junho de 2027?</label><textarea id="q1"></textarea>
+<label class="f" for="q2">2. Qual é a sua principal preocupação financeira hoje?</label><textarea id="q2"></textarea>
+<label class="f" for="q3">3. Quais compromissos financeiros, pessoais e da empresa, mais pesam no seu mês?</label><textarea id="q3"></textarea>
+<label class="f" for="q4">4. Quais frentes da cardiologia você quer fortalecer primeiro?</label><textarea id="q4"></textarea>
+<label class="f" for="q5">5. Quanto tempo semanal você consegue dedicar às ações do plano?</label><textarea id="q5"></textarea>
+<label class="f" for="q6">6. Existe algum projeto que você já queria ter começado e ainda não saiu do papel?</label><textarea id="q6"></textarea>
+<label class="f" for="q7">7. O que seria um sucesso claro em seis meses?</label><textarea id="q7"></textarea>
+<p style="margin-top:22px"><button class="btn" type="button" id="send">Enviar respostas por e-mail</button><button class="btn line" type="button" id="copy">Copiar respostas</button></p>
+<p id="st" role="status" aria-live="polite"></p>
+</div>
+</div></section>
+
+<section id="parceria"><div class="wrap">
+<h2>Como trabalhamos juntas</h2>
+<div class="grid">
+<div class="card"><span class="ic">📅</span><h3>Reunião mensal</h3><small>60 min, com relatório</small></div>
+<div class="card"><span class="ic">🔍</span><h3>Revisão no 3º mês</h3><small>Ajuste do plano</small></div>
+<div class="card"><span class="ic">💬</span><h3>Suporte</h3><small>WhatsApp ou e-mail, resposta em até 2 dias úteis</small></div>
+<div class="card"><span class="ic">🛡️</span><h3>Garantia de 15 dias</h3><small>Encerramento sem multa se não for adequado</small></div>
+<div class="card"><span class="ic">🔒</span><h3>Sigilo</h3><small>Seus dados e materiais são seus</small></div>
+</div>
+<h3 style="margin-top:32px">Você recebe em 15 dias</h3>
+<div class="chips">
+<span class="chip">📊 Diagnóstico PF e PJ</span><span class="chip">🎯 Metas mensais</span><span class="chip">🧾 Mapa de dívidas</span><span class="chip">🧭 Diagnóstico estratégico</span><span class="chip">🗺️ Rascunho do plano</span><span class="chip">🧰 Kit de modelos</span><span class="chip">📑 1º relatório</span>
+</div>
+<p class="sub" style="margin-top:20px">Resultados dependem da implementação e de fatores externos. A BEMVI garante a entrega integral do que está na proposta, não faturamento ou captação de pacientes.</p>
+</div></section>
+</main>
+<footer><div class="wrap fl"><img src="assets/logo.png" alt="" width="44" height="44" loading="lazy"><span>BEMVI HUB · (86) 98824-6013 · institutobemvi@gmail.com</span></div></footer>
+<script>
+(function(){
+var TO='suylanesb@hotmail.com',st=document.getElementById('st');
+var cks=document.querySelectorAll('.ck input');
+function prog(){var n=0;cks.forEach(function(c){if(c.checked)n++});
+document.getElementById('pb').style.width=(n/cks.length*100)+'%';
+document.getElementById('prog').textContent=n+' de '+cks.length+' itens reunidos. Se faltar algo, avise: seguimos com o que houver.';}
+cks.forEach(function(c){c.addEventListener('change',prog)});
+function txt(){var o='Respostas do kickoff - '+(document.getElementById('nome').value||'')+'\n\n';
+var ls=document.querySelectorAll('#kf label.f');
+for(var i=1;i<ls.length;i++){var id=ls[i].getAttribute('for');o+=ls[i].textContent+'\n'+(document.getElementById(id).value||'(sem resposta)')+'\n\n';}
+return o;}
+function cp(t){try{return navigator.clipboard.writeText(t).then(function(){return true},function(){return false});}catch(e){return Promise.resolve(false);}}
+document.getElementById('send').addEventListener('click',function(){
+var t=txt();
+cp(t).then(function(ok){
+st.textContent='Abrindo o seu e-mail para '+TO+'.'+(ok?' As respostas também foram copiadas: se o texto vier cortado, cole no corpo da mensagem.':' Se o texto vier cortado, use Copiar respostas e cole no e-mail.');
+window.location.href='mailto:'+TO+'?subject='+encodeURIComponent('Respostas do kickoff - Mariel Osório')+'&body='+encodeURIComponent(t);
+});});
+document.getElementById('copy').addEventListener('click',function(){
+cp(txt()).then(function(ok){st.textContent=ok?'Respostas copiadas. Cole no e-mail para '+TO+'.':'Não foi possível copiar automaticamente. Selecione o texto dos campos e copie manualmente.';});});
+})();
+</script>
+</body>
+</html>
